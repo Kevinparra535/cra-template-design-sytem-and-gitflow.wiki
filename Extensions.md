@@ -1,4 +1,4 @@
-##### Extensions that complement the structure:
+### Extensions that complement the structure:
 
 - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
@@ -6,7 +6,7 @@
 - [GitGraph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph)
 - [GitHistory](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
 
-##### Optional extensions:
+### Optional extensions:
 
 - [Icon Packages](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
 - [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
